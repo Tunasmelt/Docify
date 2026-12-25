@@ -4,7 +4,7 @@
 
 Docify is a multi-tenant document Q&A app. Upload a PDF, Word doc, slide deck, or HTML file, ask a question in plain language, and watch the answer stream in — every citation independently re-checked against the source *after* generation and labelled **supported**, **partial**, or **unverified**, so you know which claims to trust before you act on them.
 
-[**Live demo →**](https://docify-web-steel.vercel.app) · [Architecture](.agent/ARCHITECTURE.md) · [License](LICENSE)
+[**Live demo →**](https://docify-kappa-liard.vercel.app) · [Architecture](.agent/ARCHITECTURE.md) · [License](LICENSE)
 
 ![Docify landing page](docs/screenshots/01-landing.png)
 
